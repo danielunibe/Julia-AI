@@ -23,4 +23,3 @@ Julia is in private pre-release development. Current development builds include 
 ## Future compatibility
 
 Windows 10 x64, Windows ARM64, macOS Apple Silicon, macOS Intel, and Linux remain pending platform validation. Support will be announced only after build, installation, and runtime checks are completed for each target.
-

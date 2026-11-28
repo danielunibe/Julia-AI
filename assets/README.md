@@ -22,4 +22,3 @@ When the application can be captured safely without installing a new build or ch
 6. Reader and Editor showing a synthetic document.
 
 Before adding images, confirm they contain no names, email addresses, personal files, local paths, API keys, test overlays, or private content. Keep the original product identity intact.
-

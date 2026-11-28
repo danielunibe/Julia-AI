@@ -6,4 +6,3 @@ contact_links:
   - name: Report a security vulnerability privately
     url: https://github.com/danielunibe/Julia-AI/security/advisories/new
     about: Do not report vulnerabilities in public issues.
-

@@ -30,4 +30,3 @@ The project has not selected and approved a public model/runtime bundle. Do not 
 - The local-first product direction does not guarantee that all workflows work offline.
 - Windows packaging is configured for NSIS/MSI and a WebView2 bootstrapper, but install behavior has not been qualified for a public release.
 - Dependencies, model licenses, and third-party notices will be listed with the authorized release.
-

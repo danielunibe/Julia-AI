@@ -20,4 +20,3 @@ AI capabilities depend on the installed build, an available model/provider, and 
 ## Before reporting a problem
 
 Record the Julia version, operating system, architecture, and steps to reproduce. Use only synthetic or redacted examples. Never attach personal knowledge files, credentials, API keys, or unredacted logs to a public issue.
-

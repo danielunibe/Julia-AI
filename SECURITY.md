@@ -11,4 +11,3 @@ If GitHub does not offer the private reporting option, contact the owner through
 Please include the affected release or development build, a concise impact description, and safe reproduction steps. Do not attach real user documents, credentials, access tokens, or private logs.
 
 No response-time or coordinated-disclosure commitment has been published.
-

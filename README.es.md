@@ -123,4 +123,3 @@ Consulta el [roadmap público](ROADMAP.md). No contiene fechas comprometidas.
 Julia fue creada por **Daniel Unibe**, quien dirige su diseño de producto y desarrollo. Su perfil profesional público describe trabajo en productos digitales complejos, sistemas de interacción y experiencias humano–IA, con prototipado para validar el comportamiento de productos.
 
 [Perfil de GitHub](https://github.com/danielunibe) · [LinkedIn](https://www.linkedin.com/in/danielunibe/)
-

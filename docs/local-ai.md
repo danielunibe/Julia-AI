@@ -17,4 +17,3 @@ Optional remote-provider paths require explicit user consent and an internet con
 ## Availability
 
 Until a release states otherwise, do not assume that local AI is bundled, available offline, or compatible with a particular model or GPU. Check the [release notes](https://github.com/danielunibe/Julia-AI/releases) for approved model/runtime details.
-

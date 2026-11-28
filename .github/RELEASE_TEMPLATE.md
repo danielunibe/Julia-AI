@@ -55,4 +55,3 @@ Summarize relevant data-handling changes, security notes, and applicable third-p
 - [ ] Requirements and known issues are reviewed.
 - [ ] Third-party dependency, font, icon, and model notices are reviewed.
 - [ ] No user data, credentials, development logs, or private source files are included.
-

@@ -18,4 +18,3 @@ The release will provide version-specific steps for updating, rolling back, and 
 ## Distribution policy
 
 Installers are published as GitHub Release assets and are not stored in the Git history. A release will identify its version, channel, architecture, checksum, signing state, requirements, known issues, and applicable third-party notices.
-

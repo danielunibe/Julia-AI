@@ -17,4 +17,3 @@ Local AI depends on an approved model/runtime and compatible hardware. No public
 Use the [bug report form](https://github.com/danielunibe/Julia-AI/issues/new?template=bug-report.yml) and include the version, OS, architecture, and reproduction steps. Do not attach personal files, private conversations, credentials, API keys, or unredacted logs.
 
 For a suspected vulnerability, use the private process in [SECURITY.md](../SECURITY.md), not a public issue.
-

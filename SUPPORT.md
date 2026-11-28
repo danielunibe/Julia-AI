@@ -10,4 +10,3 @@ For product questions, use [GitHub Discussions](https://github.com/danielunibe/J
 Do not include personal documents, account details, credentials, API keys, or unredacted logs in a public report. For a security concern, follow [SECURITY.md](SECURITY.md) and use private reporting.
 
 No support email address or response-time commitment has been published.
-

@@ -26,4 +26,3 @@ Source capture, normalization, indexing, AI, and graph workflows are not equally
 ## Source and licensing
 
 The product source remains private and is not included here. No public source-code license or final binary redistribution terms have been declared. See [Privacy](../PRIVACY.md), [Security](../SECURITY.md), and the [release template](../.github/RELEASE_TEMPLATE.md).
-

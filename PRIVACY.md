@@ -19,4 +19,3 @@ Cloud synchronization is not available in the current product documentation. Do 
 This repository publishes product documentation and approved artwork. It does not contain Julia's private source code, user data, database files, or installers.
 
 Before the first public software release, the product's data flows, third-party components, model licensing, and formal privacy materials must be reviewed and documented.
-

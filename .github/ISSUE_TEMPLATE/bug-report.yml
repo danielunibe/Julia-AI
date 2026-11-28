@@ -72,4 +72,3 @@ body:
       description: Attach only redacted or synthetic screenshots and logs. Check that no personal information or secrets are visible.
     validations:
       required: false
-

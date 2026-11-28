@@ -34,4 +34,3 @@ body:
       description: Who benefits, and how?
     validations:
       required: true
-
