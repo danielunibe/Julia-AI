@@ -1,0 +1,75 @@
+name: Bug report
+description: Report a reproducible problem in a Julia build.
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include personal documents, private conversations, email addresses, passwords, API keys, or unredacted logs. Use the private security channel for vulnerabilities.
+  - type: input
+    id: version
+    attributes:
+      label: Julia version
+      description: Use the public release version. If you are using a private or test build, say so without sharing private files.
+      placeholder: Not installed / version shown in About
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+      placeholder: Windows 11, macOS, or Linux distribution and version
+    validations:
+      required: true
+  - type: input
+    id: architecture
+    attributes:
+      label: System architecture
+      placeholder: x64, ARM64, Apple Silicon, or unknown
+    validations:
+      required: true
+  - type: textarea
+    id: hardware
+    attributes:
+      label: Relevant hardware
+      description: Optional. Share only general CPU, RAM, GPU, and VRAM details if they matter to the issue.
+      placeholder: CPU / RAM / GPU / VRAM
+    validations:
+      required: false
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem description
+      description: What happened, and where in the app?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open...
+        2. Select...
+        3. Observe...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Optional evidence
+      description: Attach only redacted or synthetic screenshots and logs. Check that no personal information or secrets are visible.
+    validations:
+      required: false
+

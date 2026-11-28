@@ -1,0 +1,37 @@
+name: Feature request
+description: Suggest a user-facing improvement to Julia.
+title: "[Feature]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Keep the request focused on the user need. Do not include private documents, credentials, or personal information.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or need
+      description: What are you trying to accomplish?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed improvement
+      description: Describe what Julia could do.
+    validations:
+      required: true
+  - type: textarea
+    id: use_case
+    attributes:
+      label: Example use case
+      description: Give a concrete example without sharing private user data.
+    validations:
+      required: true
+  - type: textarea
+    id: benefit
+    attributes:
+      label: Expected benefit
+      description: Who benefits, and how?
+    validations:
+      required: true
+

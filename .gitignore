@@ -1,0 +1,19 @@
+# Local configuration and generated files
+.env
+.env.*
+!.env.example
+*.log
+node_modules/
+dist/
+target/
+build/
+
+# Installers belong on GitHub Releases, never in Git history
+*.exe
+*.msi
+*.dmg
+*.pkg
+*.AppImage
+*.deb
+*.rpm
+
